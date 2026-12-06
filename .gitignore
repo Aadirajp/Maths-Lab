@@ -1,0 +1,24 @@
+# Dependencies & package caches
+node_modules/
+.npm/
+
+# Build outputs
+dist/
+*.tsbuildinfo
+
+# Android / Gradle generated artifacts
+app/android/.gradle/
+app/android/build/
+app/android/app/build/
+app/android/capacitor-cordova-android-plugins/build/
+app/android/local.properties
+*.apk
+*.aab
+
+# Editor & OS files
+.DS_Store
+.idea/
+*.iml
+.vscode/
+.env
+.env.*

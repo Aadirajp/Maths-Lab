@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-cream: #FBF9F5;
+    --bg-card: #F4EFE6;
+    --bg-card-alt: #EFE8DC;
+    --border-hairline: #E5DEC9;
+    --ink-primary: #181715;
+    --ink-secondary: #5C574F;
+    --accent-terracotta: #B84A2E;
+    --accent-forest: #2D5A43;
+    --accent-amber: #A66E1B;
+  }
+
+  html,
+  body {
+    background-color: var(--bg-cream);
+    color: var(--ink-primary);
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: contain;
+  }
+}
+
+.font-editorial {
+  font-family: "Newsreader", "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, Cambria, serif;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", "SFMono-Regular", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Mobile-safe KaTeX rendering */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+  padding: 0.35rem 0.15rem;
+  margin: 0.5rem 0;
+  -webkit-overflow-scrolling: touch;
+}
+
+.katex {
+  font-size: 1.02em;
+  color: #181715;
+}
+
+.safe-top {
+  padding-top: max(env(safe-area-inset-top), 0.75rem);
+}
+
+.safe-bottom {
+  padding-bottom: max(env(safe-area-inset-bottom), 0.75rem);
+}

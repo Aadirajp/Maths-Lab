@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#FBF9F5"/>
+  <rect x="420" y="760" width="240" height="240" rx="56" fill="#B84A2E"/>
+  <path d="M590 822 H486 L552 880 L486 938 H590" fill="none" stroke="#FBF9F5" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="540" y="1085" text-anchor="middle" font-family="Georgia, serif" font-size="56" font-weight="600" fill="#181715">NST Maths Lab</text>
+  <text x="540" y="1142" text-anchor="middle" font-family="monospace" font-size="24" fill="#5C574F">12 LAB SHEETS · OFFLINE TUTOR</text>
+</svg>

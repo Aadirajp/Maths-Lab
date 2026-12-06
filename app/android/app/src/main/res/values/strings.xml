@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">NST Maths Lab</string>
+    <string name="title_activity_main">NST Maths Lab</string>
+    <string name="package_name">com.nst.mathslab</string>
+    <string name="custom_url_scheme">com.nst.mathslab</string>
+</resources>

@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #FBF9F5;
+    --bg-card: #F4EFE6;
+    --bg-card-elevated: #EFE8DC;
+    --border-warm: #E5DEC9;
+    --ink-primary: #181715;
+    --ink-secondary: #5C574F;
+    --accent-terracotta: #B84A39;
+    --accent-forest: #2E5A44;
+    --accent-amber: #A66E1B;
+  }
+
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+}
+
+.font-editorial {
+  font-family: "Newsreader", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", "SFMono-Regular", ui-monospace, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+  padding: 0.35rem 0.25rem;
+  margin: 0.5rem 0;
+}
+
+.katex {
+  font-size: 1.03em;
+  color: #181715;
+}
